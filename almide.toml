@@ -1,7 +1,8 @@
 [package]
 name = "almide_web"
-version = "0.1.0"
+version = "0.1.1"
 description = "Browser API bindings for Almide WASM (DOM, fetch, storage, timer, console)"
+repository = "https://github.com/almide/almide-web"
 
 [targets]
 wasm = true
