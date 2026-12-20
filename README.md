@@ -52,7 +52,6 @@ const { instance } = await WebAssembly.instantiate(wasmBytes, {
 ## Relationship to other packages
 
 - **almide-wasm-bindgen**: ABI layer (type marshalling). almide-web builds on top.
-- **ceangal**: UI framework. Uses almide-web for DOM + fetch.
 - **almide-bindgen**: Native FFI. Separate from web.
 
 ## Testing (headless vectors)
